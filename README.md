@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://leungjayden.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=800&color=8B5CF6&center=true&vCenter=true&width=650&lines=%F0%9F%8E%93%20Finance%20%2B%20AICDS%20%40%20NYU%20Stern" alt="Finance + AICDS @ NYU Stern" />
+    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=800&color=8B5CF6&center=true&vCenter=true&width=650&lines=%F0%9F%8E%93%20Finance%20%2B%20AICDS%20%40%20NYU%20Stern" alt="Typing animation: Finance + AICDS @ NYU Stern" />
   </a>
 </p>
 
